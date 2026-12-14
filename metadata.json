@@ -1,0 +1,6 @@
+{
+  "name": "RecallVault",
+  "description": "100% offline-capable AI screenshot and receipt vault with local OCR, semantic search, auto-categorization, and privacy redaction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

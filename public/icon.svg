@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131926"/>
+      <stop offset="100%" stop-color="#0B0E14"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="#1E293B" stroke-width="4"/>
+  <!-- Outer Vault Frame -->
+  <rect x="116" y="108" width="280" height="296" rx="36" fill="#161E2E" stroke="#334155" stroke-width="10"/>
+  <!-- Receipt / Document Lines -->
+  <rect x="156" y="158" width="128" height="16" rx="8" fill="#475569"/>
+  <rect x="156" y="196" width="176" height="14" rx="7" fill="#334155"/>
+  <rect x="156" y="232" width="144" height="14" rx="7" fill="#334155"/>
+  <!-- Semantic Search Lens Overlay -->
+  <circle cx="296" cy="296" r="76" fill="#0B0E14" stroke="url(#accent)" stroke-width="18"/>
+  <circle cx="296" cy="296" r="36" fill="url(#accent)" fill-opacity="0.22"/>
+  <path d="M352 352 L404 404" stroke="url(#accent)" stroke-width="22" stroke-linecap="round"/>
+</svg>
